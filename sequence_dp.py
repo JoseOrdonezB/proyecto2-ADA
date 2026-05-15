@@ -53,18 +53,18 @@ def ejecutar_manual():
 
 def ejecutar_benchmark():
     bases = ["A", "C", "G", "T"]
-    tamanios = [4, 8, 12, 16, 32]
+    tamaños = [10, 100, 1000, 10000, 100000, 1000000]
 
-    for tamanio in tamanios:
+    for tamaño in tamaños:
 
-        X = "".join(random.choice(bases) for _ in range(tamanio))
-        Y = "".join(random.choice(bases) for _ in range(tamanio))
+        X = "".join(random.choice(bases) for _ in range(tamaño))
+        Y = "".join(random.choice(bases) for _ in range(tamaño))
 
         inicio = time.perf_counter()
         puntaje = sequence_alignment_dp(X, Y)
         fin = time.perf_counter()
 
-        print(f"\nTamaño: {tamanio}")
+        print(f"\nTamaño: {tamaño}")
         print("X:", X)
         print("Y:", Y)
         print("Puntaje:", puntaje)
