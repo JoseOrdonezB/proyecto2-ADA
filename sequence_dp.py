@@ -32,8 +32,8 @@ def sequence_alignment_dp(X,Y,match=2,mismatch=-1,gap=-2):
     return dp[n][m]
 
 
-X = input("Ingresa la primera cadena: ")
-Y = input("Ingresa la segunda cadena: ")
+X = input("Ingresa la primera cadena: ").upper()
+Y = input("Ingresa la segunda cadena: ").upper()
 
 inicio = time.perf_counter()
 puntaje = sequence_alignment_dp(X,Y)
