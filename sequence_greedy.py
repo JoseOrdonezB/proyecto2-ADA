@@ -50,7 +50,7 @@ def ejecutar_benchmark():
     random.seed(123)
 
     bases = ["A", "C", "G", "T"]
-    tamaños = [10, 100, 1000, 10000, 100000, 1000000]
+    tamaños = [100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1200, 1400, 1600, 1800, 2000]
 
     for tamaño in tamaños:
         X = "".join(random.choice(bases) for _ in range(tamaño))
